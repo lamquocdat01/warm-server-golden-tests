@@ -1,6 +1,6 @@
-# Warm servers break golden tests of locally served language models: data and code
+# Warm servers can break golden tests of locally served language models: data and code
 
-Replication material for the paper "Warm Servers Break Golden Tests of Locally Served Language Models" (Dat Lam Quoc, submitted manuscript).
+Replication material for the paper "Warm Servers Can Break Golden Tests of Locally Served Language Models" (Dat Lam Quoc, submitted manuscript).
 
 The study re-runs golden-file tests on two local model servers, Ollama and llama-server, with the server either freshly started ("cold") or already used ("warm"). It asks how many tests fail although nothing under test has changed, which switch really disables the prompt cache, and whether suites of open-source projects are affected.
 
