@@ -1,0 +1,1565 @@
+{
+ "successful_attempt": {
+  "RQ1|qwen|E1|C": 1,
+  "RQ1|qwen|E1|W": 1,
+  "RQ1|qwen|E1|K": 1,
+  "RQ1|llama|E1|C": 1,
+  "RQ1|llama|E1|W": 2,
+  "RQ1|llama|E1|K": 1,
+  "RQ1|qwen|E2|C": 1,
+  "RQ1|qwen|E2|W": 1,
+  "RQ1|qwen|E2|X": 1,
+  "RQ1|llama|E2|C": 1,
+  "RQ1|llama|E2|W": 1,
+  "RQ1|llama|E2|X": 1,
+  "RQ3|pdl_s": 1,
+  "RQ3|gotests": 1,
+  "RQ3|pdl_c": 1,
+  "RQ2a|0.40.23|main": 1,
+  "RQ2a|0.40.23|R": 1,
+  "RQ2a|0.40.23|N": 1,
+  "RQ2a|0.40.23|K": 1,
+  "RQ2a|0.30.7|main": 1,
+  "RQ2a|0.30.7|R": 1,
+  "RQ2a|0.30.7|N": 1,
+  "RQ2a|0.30.7|K": 1,
+  "RQ2a|0.40.22|main": 1,
+  "RQ2a|0.40.22|R": 1,
+  "RQ2a|0.40.22|N": 1,
+  "RQ2a|0.40.22|K": 1,
+  "RQ2a|0.30.10|main": 1,
+  "RQ2a|0.30.10|R": 1,
+  "RQ2a|0.30.10|N": 1,
+  "RQ2a|0.30.10|K": 1,
+  "RQ2a|LS0.40.23|main": 1,
+  "RQ2a|LS0.40.23|R": 1,
+  "RQ3|council": 1,
+  "RQ3|mall": 1,
+  "RQ3|rollama": 1,
+  "RQ1|phi4|E1|C": 1,
+  "RQ1|phi4|E1|W": 1
+ },
+ "RQ1": {
+  "pairs": {
+   "qwen2.5:3b|E1": {
+    "n_questions": 120,
+    "FA_cold": 0.0,
+    "FA_warm": 0.21458333333333332,
+    "delta": 0.21458333333333332,
+    "delta_ci95": [
+     0.17152777777777778,
+     0.25833333333333336
+    ],
+    "cohen_h": 0.9632758884446262,
+    "sign_test": {
+     "n_positive": "70",
+     "n_negative": "0",
+     "p": Infinity
+    },
+    "FA_by_run": {
+     "L1": 0.0,
+     "L2": 0.0,
+     "L3": 0.0,
+     "WA1": 0.15416666666666667,
+     "WA2": 0.1625,
+     "WA3": 0.1625,
+     "WB1": 0.275,
+     "WB2": 0.26666666666666666,
+     "WB3": 0.26666666666666666
+    },
+    "affected_items": 83,
+    "affected_wilson": [
+     0.28851300736075913,
+     0.4080111179567987
+    ],
+    "label": {
+     "cold": 0.0,
+     "warm": 0.034027777777777775,
+     "delta_ci95": [
+      0.015277777777777777,
+      0.05694444444444444
+     ]
+    },
+    "repeatability": {
+     "WA2_WA3": 1.0,
+     "K1_K2": 1.0
+    },
+    "order": {
+     "FA_WA": 0.1597222222222222,
+     "FA_WB": 0.26944444444444443,
+     "delta": 0.10972222222222222,
+     "ci95": [
+      0.08194444444444446,
+      0.14027777777777778
+     ]
+    },
+    "interleaved": {
+     "FA_I": 0.1625,
+     "delta_I_WA": 0.0027777777777777957,
+     "ci90": [
+      0.0,
+      0.00694444444444442
+     ],
+     "equivalent_1pp": true
+    },
+    "cache_off": {
+     "deviation_vs_same_mode_golden": 0.0,
+     "deviation_vs_default_golden": 0.39166666666666666,
+     "FA_P": 0.1625,
+     "P_minus_WA": 0.0027777777777777957,
+     "K_reload_gt_2s": 0.011111111111111112
+    },
+    "cost": {
+     "minutes_by_run": {
+      "WA1": 7.9,
+      "WA2": 7.6,
+      "WA3": 7.5,
+      "G": 24.9,
+      "L1": 22.6,
+      "L2": 22.2,
+      "L3": 22.4,
+      "K1": 30.3,
+      "K2": 30.3,
+      "K3": 30.5
+     },
+     "cost_ratio_vs_warm": 3.9615623938335256,
+     "cost_ratio_vs_warm_ci95": [
+      3.6884531232234474,
+      4.2693316968582185
+     ],
+     "cost_ratio_vs_cold": 1.3192352455571539,
+     "cost_ratio_vs_cold_ci95": [
+      1.2839570663724436,
+      1.3494350920932825
+     ]
+    }
+   },
+   "llama3.2:3b|E1": {
+    "n_questions": 120,
+    "FA_cold": 0.0,
+    "FA_warm": 0.04791666666666667,
+    "delta": 0.04791666666666667,
+    "delta_ci95": [
+     0.03194444444444444,
+     0.06597222222222222
+    ],
+    "cohen_h": 0.4413714293874818,
+    "sign_test": {
+     "n_positive": "32",
+     "n_negative": "0",
+     "p": 2.3283064365386963e-10
+    },
+    "FA_by_run": {
+     "L1": 0.0,
+     "L2": 0.0,
+     "L3": 0.0,
+     "WA1": 0.0125,
+     "WA2": 0.0125,
+     "WA3": 0.0125,
+     "WB1": 0.0875,
+     "WB2": 0.09583333333333334,
+     "WB3": 0.06666666666666667
+    },
+    "affected_items": 35,
+    "affected_wilson": [
+     0.1067638452759232,
+     0.19606184802116922
+    ],
+    "label": {
+     "cold": 0.0,
+     "warm": 0.0020833333333333333,
+     "delta_ci95": [
+      0.0,
+      0.005555555555555556
+     ]
+    },
+    "repeatability": {
+     "WA2_WA3": 1.0,
+     "K1_K2": 1.0
+    },
+    "order": {
+     "FA_WA": 0.0125,
+     "FA_WB": 0.08333333333333333,
+     "delta": 0.07083333333333333,
+     "ci95": [
+      0.04583333333333334,
+      0.09722222222222222
+     ]
+    },
+    "interleaved": {
+     "FA_I": 0.013888888888888888,
+     "delta_I_WA": 0.0013888888888888874,
+     "ci90": [
+      -0.0027777777777777783,
+      0.005555555555555556
+     ],
+     "equivalent_1pp": true
+    },
+    "cache_off": {
+     "deviation_vs_same_mode_golden": 0.0,
+     "deviation_vs_default_golden": 0.19583333333333333,
+     "FA_P": 0.0125,
+     "P_minus_WA": 0.0,
+     "K_reload_gt_2s": 0.019444444444444445
+    },
+    "cost": {
+     "minutes_by_run": {
+      "WA1": 19.7,
+      "WA2": 19.7,
+      "WA3": 19.8,
+      "G": 20.2,
+      "L1": 19.9,
+      "L2": 20.3,
+      "L3": 19.5,
+      "K1": 29.5,
+      "K2": 29.2,
+      "K3": 29.3
+     },
+     "cost_ratio_vs_warm": 1.4883770132635723,
+     "cost_ratio_vs_warm_ci95": [
+      1.4645375101907596,
+      1.5118810019082412
+     ],
+     "cost_ratio_vs_cold": 1.4695583783772506,
+     "cost_ratio_vs_cold_ci95": [
+      1.4459046566930567,
+      1.492786704185954
+     ]
+    }
+   },
+   "qwen2.5:3b|E2": {
+    "n_questions": 120,
+    "FA_cold": 0.0,
+    "FA_warm": 0.21458333333333332,
+    "delta": 0.21458333333333332,
+    "delta_ci95": [
+     0.17152777777777778,
+     0.25833333333333336
+    ],
+    "cohen_h": 0.9632758884446262,
+    "sign_test": {
+     "n_positive": "70",
+     "n_negative": "0",
+     "p": Infinity
+    },
+    "FA_by_run": {
+     "L1": 0.0,
+     "L2": 0.0,
+     "L3": 0.0,
+     "WA1": 0.15416666666666667,
+     "WA2": 0.1625,
+     "WA3": 0.1625,
+     "WB1": 0.275,
+     "WB2": 0.26666666666666666,
+     "WB3": 0.26666666666666666
+    },
+    "affected_items": 83,
+    "affected_wilson": [
+     0.28851300736075913,
+     0.4080111179567987
+    ],
+    "label": {
+     "cold": 0.0,
+     "warm": 0.034027777777777775,
+     "delta_ci95": [
+      0.015277777777777777,
+      0.05694444444444444
+     ]
+    },
+    "repeatability": {
+     "WA2_WA3": 1.0,
+     "X1_X2": 1.0
+    },
+    "order": {
+     "FA_WA": 0.1597222222222222,
+     "FA_WB": 0.26944444444444443,
+     "delta": 0.10972222222222222,
+     "ci95": [
+      0.08194444444444446,
+      0.14027777777777778
+     ]
+    },
+    "interleaved": {
+     "FA_I": 0.1625,
+     "delta_I_WA": 0.0027777777777777957,
+     "ci90": [
+      0.0,
+      0.00694444444444442
+     ],
+     "equivalent_1pp": true
+    },
+    "cache_off": {
+     "deviation_vs_same_mode_golden": 0.0,
+     "deviation_vs_default_golden": 0.39166666666666666,
+     "X_cache_n_0": 1.0
+    },
+    "cost": {
+     "minutes_by_run": {
+      "WA1": 7.6,
+      "WA2": 7.3,
+      "WA3": 7.3,
+      "G": 21.1,
+      "L1": 21.2,
+      "L2": 21.2,
+      "L3": 21.1,
+      "X1": 23.9,
+      "X2": 23.8,
+      "X3": 23.6
+     },
+     "cost_ratio_vs_warm": 3.2077355739913065,
+     "cost_ratio_vs_warm_ci95": [
+      2.9821183452702886,
+      3.4622663824786173
+     ],
+     "cost_ratio_vs_cold": 1.1242596240423186,
+     "cost_ratio_vs_cold_ci95": [
+      1.097918407257884,
+      1.1434219657433191
+     ]
+    }
+   },
+   "llama3.2:3b|E2": {
+    "n_questions": 120,
+    "FA_cold": 0.0,
+    "FA_warm": 0.02847222222222222,
+    "delta": 0.02847222222222222,
+    "delta_ci95": [
+     0.018055555555555554,
+     0.04027777777777778
+    ],
+    "cohen_h": 0.33909659237891776,
+    "sign_test": {
+     "n_positive": "27",
+     "n_negative": "0",
+     "p": 7.450580596923828e-09
+    },
+    "FA_by_run": {
+     "L1": 0.0,
+     "L2": 0.0,
+     "L3": 0.0,
+     "WA1": 0.004166666666666667,
+     "WA2": 0.004166666666666667,
+     "WA3": 0.004166666666666667,
+     "WB1": 0.075,
+     "WB2": 0.04583333333333333,
+     "WB3": 0.0375
+    },
+    "affected_items": 27,
+    "affected_wilson": [
+     0.07847738238638599,
+     0.1587319055739621
+    ],
+    "label": {
+     "cold": 0.0,
+     "warm": 0.003472222222222222,
+     "delta_ci95": [
+      0.0006944444444444445,
+      0.007638888888888889
+     ]
+    },
+    "repeatability": {
+     "WA2_WA3": 1.0,
+     "X1_X2": 1.0
+    },
+    "order": {
+     "FA_WA": 0.004166666666666667,
+     "FA_WB": 0.05277777777777778,
+     "delta": 0.04861111111111111,
+     "ci95": [
+      0.030555555555555555,
+      0.06805555555555555
+     ]
+    },
+    "interleaved": {
+     "FA_I": 0.006944444444444444,
+     "delta_I_WA": 0.0027777777777777775,
+     "ci90": [
+      0.0,
+      0.005555555555555557
+     ],
+     "equivalent_1pp": true
+    },
+    "cache_off": {
+     "deviation_vs_same_mode_golden": 0.0,
+     "deviation_vs_default_golden": 0.175,
+     "X_cache_n_0": 1.0
+    },
+    "cost": {
+     "minutes_by_run": {
+      "WA1": 21.6,
+      "WA2": 21.3,
+      "WA3": 21.7,
+      "G": 20.7,
+      "L1": 20.6,
+      "L2": 20.9,
+      "L3": 20.9,
+      "X1": 23.4,
+      "X2": 23.2,
+      "X3": 22.8
+     },
+     "cost_ratio_vs_warm": 1.074431490924429,
+     "cost_ratio_vs_warm_ci95": [
+      1.0638235176467075,
+      1.0862288260267645
+     ],
+     "cost_ratio_vs_cold": 1.1136383450824123,
+     "cost_ratio_vs_cold_ci95": [
+      1.1035832185967858,
+      1.1242764239748417
+     ]
+    }
+   },
+   "phi4-mini:3.8b|E1": null,
+   "phi4-mini:3.8b|E2": null
+  },
+  "pairs_80_new": {
+   "qwen2.5:3b|E1": {
+    "FA_cold": 0.0,
+    "FA_warm": 0.196875,
+    "delta": 0.196875,
+    "delta_ci95": [
+     0.14479166666666668,
+     0.25104166666666666
+    ],
+    "sign_test": {
+     "n_positive": "44",
+     "n_negative": "0",
+     "p": 5.684341886080802e-14
+    }
+   },
+   "llama3.2:3b|E1": {
+    "FA_cold": 0.0,
+    "FA_warm": 0.04479166666666667,
+    "delta": 0.04479166666666667,
+    "delta_ci95": [
+     0.027083333333333334,
+     0.065625
+    ],
+    "sign_test": {
+     "n_positive": "22",
+     "n_negative": "0",
+     "p": 2.384185791015625e-07
+    }
+   },
+   "qwen2.5:3b|E2": {
+    "FA_cold": 0.0,
+    "FA_warm": 0.196875,
+    "delta": 0.196875,
+    "delta_ci95": [
+     0.14479166666666668,
+     0.25104166666666666
+    ],
+    "sign_test": {
+     "n_positive": "44",
+     "n_negative": "0",
+     "p": 5.684341886080802e-14
+    }
+   },
+   "llama3.2:3b|E2": {
+    "FA_cold": 0.0,
+    "FA_warm": 0.03125,
+    "delta": 0.03125,
+    "delta_ci95": [
+     0.016666666666666666,
+     0.04791666666666667
+    ],
+    "sign_test": {
+     "n_positive": "18",
+     "n_negative": "0",
+     "p": 3.814697265625e-06
+    }
+   }
+  },
+  "H1": {
+   "p_holm": {
+    "llama3.2:3b|E1": 9.313225746154785e-10,
+    "llama3.2:3b|E2": 2.2351741790771484e-08,
+    "qwen2.5:3b|E1": 1.0,
+    "qwen2.5:3b|E2": 1.0
+   },
+   "meets_threshold": {
+    "qwen2.5:3b|E1": false,
+    "llama3.2:3b|E1": true,
+    "qwen2.5:3b|E2": false,
+    "llama3.2:3b|E2": false
+   },
+   "missing_pairs": [],
+   "conclusion": "NOT SUPPORTED"
+  },
+  "H1b": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": true,
+   "qwen2.5:3b|E2": true,
+   "llama3.2:3b|E2": true
+  },
+  "H1c": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": true,
+   "qwen2.5:3b|E2": true,
+   "llama3.2:3b|E2": true
+  },
+  "H1e": {
+   "qwen2.5:3b|E1": [
+    0.08194444444444446,
+    0.14027777777777778
+   ],
+   "llama3.2:3b|E1": [
+    0.04583333333333334,
+    0.09722222222222222
+   ],
+   "qwen2.5:3b|E2": [
+    0.08194444444444446,
+    0.14027777777777778
+   ],
+   "llama3.2:3b|E2": [
+    0.030555555555555555,
+    0.06805555555555555
+   ]
+  },
+  "H1f": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": true,
+   "qwen2.5:3b|E2": true,
+   "llama3.2:3b|E2": true
+  },
+  "H2a_RQ1": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": true
+  },
+  "H2b_RQ1": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": true
+  },
+  "H2c_RQ1": {
+   "qwen2.5:3b|E2": true,
+   "llama3.2:3b|E2": true
+  },
+  "H2f": {
+   "qwen2.5:3b|E1": true,
+   "llama3.2:3b|E1": false,
+   "qwen2.5:3b|E2": true,
+   "llama3.2:3b|E2": false
+  }
+ },
+ "RQ2a": {
+  "0.30.7": {
+   "reference_seconds": 7.3623175,
+   "class": {
+    "P": "NOT OFF",
+    "S": "OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "predicted": {
+    "P": "NOT OFF",
+    "S": "OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "matches_prediction": {
+    "P": true,
+    "S": true,
+    "R": true,
+    "N": true,
+    "K": true
+   },
+   "class_by_run": {
+    "P1": "NOT OFF",
+    "P2": "NOT OFF",
+    "P3": "NOT OFF",
+    "S1": "OFF",
+    "S2": "OFF",
+    "S3": "OFF",
+    "Sd": "OFF",
+    "R1": "OFF",
+    "R2": "OFF",
+    "R3": "OFF",
+    "Rd": "NOT OFF",
+    "N1": "NOT OFF",
+    "N2": "NOT OFF",
+    "N3": "NOT OFF",
+    "Nd": "NOT OFF",
+    "K1": "OFF",
+    "K2": "OFF",
+    "K3": "OFF"
+   },
+   "deviation_vs_C1": {
+    "C2": 0.0,
+    "W1": 0.3,
+    "W2": 0.3,
+    "W3": 0.3,
+    "P1": 0.3,
+    "P2": 0.3,
+    "P3": 0.3,
+    "S1": 0.35,
+    "S2": 0.35,
+    "S3": 0.35,
+    "Sd": 0.35,
+    "R0": 0.325,
+    "R1": 0.325,
+    "R2": 0.325,
+    "R3": 0.325,
+    "Rd": 0.575,
+    "N0": 0.0,
+    "N1": 0.3,
+    "N2": 0.3,
+    "N3": 0.3,
+    "Nd": 0.425,
+    "K0": 0.35,
+    "K1": 0.35,
+    "K2": 0.35,
+    "K3": 0.35
+   },
+   "deviation_vs_cold_run_of_branch": {
+    "P1": 0.3,
+    "P2": 0.3,
+    "P3": 0.3,
+    "S1": 0.35,
+    "S2": 0.35,
+    "S3": 0.35,
+    "Sd": 0.35,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "Rd": 0.55,
+    "N1": 0.3,
+    "N2": 0.3,
+    "N3": 0.3,
+    "Nd": 0.425,
+    "K1": 0.0,
+    "K2": 0.0,
+    "K3": 0.0
+   },
+   "minutes_by_run": {
+    "C1": 3.96,
+    "C2": 3.99,
+    "W1": 1.61,
+    "W2": 1.61,
+    "W3": 1.62,
+    "P1": 1.61,
+    "P2": 1.61,
+    "P3": 1.61,
+    "S1": 4.28,
+    "S2": 4.22,
+    "S3": 4.23,
+    "Sd": 4.22,
+    "R0": 4.1,
+    "R1": 4.07,
+    "R2": 4.14,
+    "R3": 4.08,
+    "Rd": 1.53,
+    "N0": 3.96,
+    "N1": 1.62,
+    "N2": 1.63,
+    "N3": 1.61,
+    "Nd": 1.58,
+    "K0": 6.13,
+    "K1": 6.06,
+    "K2": 6.18,
+    "K3": 6.14
+   }
+  },
+  "0.30.10": {
+   "reference_seconds": 7.419009,
+   "class": {
+    "P": "NOT OFF",
+    "S": "PARTLY",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "predicted": {
+    "P": "NOT OFF",
+    "S": "NOT OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "matches_prediction": {
+    "P": true,
+    "S": false,
+    "R": true,
+    "N": true,
+    "K": true
+   },
+   "class_by_run": {
+    "P1": "NOT OFF",
+    "P2": "NOT OFF",
+    "P3": "NOT OFF",
+    "S1": "OFF",
+    "S2": "NOT OFF",
+    "S3": "NOT OFF",
+    "Sd": "NOT OFF",
+    "R1": "OFF",
+    "R2": "OFF",
+    "R3": "OFF",
+    "Rd": "NOT OFF",
+    "N1": "NOT OFF",
+    "N2": "NOT OFF",
+    "N3": "NOT OFF",
+    "Nd": "NOT OFF",
+    "K1": "OFF",
+    "K2": "OFF",
+    "K3": "OFF"
+   },
+   "deviation_vs_C1": {
+    "C2": 0.0,
+    "W1": 0.3,
+    "W2": 0.3,
+    "W3": 0.3,
+    "P1": 0.3,
+    "P2": 0.3,
+    "P3": 0.3,
+    "S1": 0.0,
+    "S2": 0.3,
+    "S3": 0.3,
+    "Sd": 0.425,
+    "R0": 0.325,
+    "R1": 0.325,
+    "R2": 0.325,
+    "R3": 0.325,
+    "Rd": 0.575,
+    "N0": 0.0,
+    "N1": 0.3,
+    "N2": 0.3,
+    "N3": 0.3,
+    "Nd": 0.425,
+    "K0": 0.35,
+    "K1": 0.35,
+    "K2": 0.35,
+    "K3": 0.35
+   },
+   "deviation_vs_cold_run_of_branch": {
+    "P1": 0.3,
+    "P2": 0.3,
+    "P3": 0.3,
+    "S1": 0.0,
+    "S2": 0.3,
+    "S3": 0.3,
+    "Sd": 0.425,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "Rd": 0.55,
+    "N1": 0.3,
+    "N2": 0.3,
+    "N3": 0.3,
+    "Nd": 0.425,
+    "K1": 0.0,
+    "K2": 0.0,
+    "K3": 0.0
+   },
+   "minutes_by_run": {
+    "C1": 3.96,
+    "C2": 3.98,
+    "W1": 1.6,
+    "W2": 1.61,
+    "W3": 1.61,
+    "P1": 1.62,
+    "P2": 1.61,
+    "P3": 1.61,
+    "S1": 4.01,
+    "S2": 1.61,
+    "S3": 1.61,
+    "Sd": 1.58,
+    "R0": 4.09,
+    "R1": 4.04,
+    "R2": 4.12,
+    "R3": 4.18,
+    "Rd": 1.54,
+    "N0": 4.14,
+    "N1": 1.73,
+    "N2": 1.7,
+    "N3": 1.7,
+    "Nd": 1.69,
+    "K0": 6.6,
+    "K1": 6.6,
+    "K2": 6.63,
+    "K3": 6.66
+   }
+  },
+  "0.40.22": {
+   "reference_seconds": 5.8754785,
+   "class": {
+    "P": "NOT OFF",
+    "S": "NOT OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "predicted": {
+    "P": "NOT OFF",
+    "S": "NOT OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "matches_prediction": {
+    "P": true,
+    "S": true,
+    "R": true,
+    "N": true,
+    "K": true
+   },
+   "class_by_run": {
+    "P1": "NOT OFF",
+    "P2": "NOT OFF",
+    "P3": "NOT OFF",
+    "S1": "NOT OFF",
+    "S2": "NOT OFF",
+    "S3": "NOT OFF",
+    "Sd": "NOT OFF",
+    "R1": "OFF",
+    "R2": "OFF",
+    "R3": "OFF",
+    "Rd": "NOT OFF",
+    "N1": "NOT OFF",
+    "N2": "NOT OFF",
+    "N3": "NOT OFF",
+    "Nd": "NOT OFF",
+    "K1": "OFF",
+    "K2": "OFF",
+    "K3": "OFF"
+   },
+   "deviation_vs_C1": {
+    "C2": 0.0,
+    "W1": 0.225,
+    "W2": 0.225,
+    "W3": 0.225,
+    "P1": 0.225,
+    "P2": 0.225,
+    "P3": 0.225,
+    "S1": 0.225,
+    "S2": 0.225,
+    "S3": 0.225,
+    "Sd": 0.5,
+    "R0": 0.35,
+    "R1": 0.35,
+    "R2": 0.35,
+    "R3": 0.35,
+    "Rd": 0.55,
+    "N0": 0.0,
+    "N1": 0.225,
+    "N2": 0.225,
+    "N3": 0.225,
+    "Nd": 0.5,
+    "K0": 0.375,
+    "K1": 0.375,
+    "K2": 0.375,
+    "K3": 0.375
+   },
+   "deviation_vs_cold_run_of_branch": {
+    "P1": 0.225,
+    "P2": 0.225,
+    "P3": 0.225,
+    "S1": 0.225,
+    "S2": 0.225,
+    "S3": 0.225,
+    "Sd": 0.5,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "Rd": 0.525,
+    "N1": 0.225,
+    "N2": 0.225,
+    "N3": 0.225,
+    "Nd": 0.5,
+    "K1": 0.0,
+    "K2": 0.0,
+    "K3": 0.0
+   },
+   "minutes_by_run": {
+    "C1": 3.12,
+    "C2": 3.17,
+    "W1": 1.2,
+    "W2": 1.2,
+    "W3": 1.2,
+    "P1": 1.2,
+    "P2": 1.2,
+    "P3": 1.2,
+    "S1": 1.21,
+    "S2": 1.2,
+    "S3": 1.2,
+    "Sd": 1.18,
+    "R0": 3.32,
+    "R1": 3.27,
+    "R2": 3.3,
+    "R3": 3.28,
+    "Rd": 1.15,
+    "N0": 3.15,
+    "N1": 1.2,
+    "N2": 1.2,
+    "N3": 1.2,
+    "Nd": 1.18,
+    "K0": 5.3,
+    "K1": 5.33,
+    "K2": 5.21,
+    "K3": 5.35
+   }
+  },
+  "0.40.23": {
+   "reference_seconds": 6.279384,
+   "class": {
+    "P": "NOT OFF",
+    "S": "NOT OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "predicted": {
+    "P": "NOT OFF",
+    "S": "NOT OFF",
+    "R": "PARTLY",
+    "N": "NOT OFF",
+    "K": "OFF"
+   },
+   "matches_prediction": {
+    "P": true,
+    "S": true,
+    "R": true,
+    "N": true,
+    "K": true
+   },
+   "class_by_run": {
+    "P1": "NOT OFF",
+    "P2": "NOT OFF",
+    "P3": "NOT OFF",
+    "S1": "NOT OFF",
+    "S2": "NOT OFF",
+    "S3": "NOT OFF",
+    "Sd": "NOT OFF",
+    "R1": "OFF",
+    "R2": "OFF",
+    "R3": "OFF",
+    "Rd": "NOT OFF",
+    "N1": "NOT OFF",
+    "N2": "NOT OFF",
+    "N3": "NOT OFF",
+    "Nd": "NOT OFF",
+    "K1": "OFF",
+    "K2": "OFF",
+    "K3": "OFF"
+   },
+   "deviation_vs_C1": {
+    "C2": 0.0,
+    "W1": 0.225,
+    "W2": 0.225,
+    "W3": 0.225,
+    "P1": 0.225,
+    "P2": 0.225,
+    "P3": 0.225,
+    "S1": 0.225,
+    "S2": 0.225,
+    "S3": 0.225,
+    "Sd": 0.5,
+    "R0": 0.35,
+    "R1": 0.35,
+    "R2": 0.35,
+    "R3": 0.35,
+    "Rd": 0.55,
+    "N0": 0.0,
+    "N1": 0.225,
+    "N2": 0.225,
+    "N3": 0.225,
+    "Nd": 0.5,
+    "K0": 0.375,
+    "K1": 0.375,
+    "K2": 0.375,
+    "K3": 0.375
+   },
+   "deviation_vs_cold_run_of_branch": {
+    "P1": 0.225,
+    "P2": 0.225,
+    "P3": 0.225,
+    "S1": 0.225,
+    "S2": 0.225,
+    "S3": 0.225,
+    "Sd": 0.5,
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 0.0,
+    "Rd": 0.525,
+    "N1": 0.225,
+    "N2": 0.225,
+    "N3": 0.225,
+    "Nd": 0.5,
+    "K1": 0.0,
+    "K2": 0.0,
+    "K3": 0.0
+   },
+   "minutes_by_run": {
+    "C1": 3.32,
+    "C2": 3.31,
+    "W1": 1.19,
+    "W2": 1.19,
+    "W3": 1.2,
+    "P1": 1.2,
+    "P2": 1.2,
+    "P3": 1.2,
+    "S1": 1.2,
+    "S2": 1.2,
+    "S3": 1.21,
+    "Sd": 1.18,
+    "R0": 3.57,
+    "R1": 3.28,
+    "R2": 3.27,
+    "R3": 3.28,
+    "Rd": 1.15,
+    "N0": 3.32,
+    "N1": 1.19,
+    "N2": 1.2,
+    "N3": 1.19,
+    "Nd": 1.18,
+    "K0": 4.94,
+    "K1": 5.09,
+    "K2": 4.99,
+    "K3": 5.0
+   }
+  },
+  "llama-server": {
+   "reference_seconds": 7.062293,
+   "class": {
+    "X": "OFF",
+    "CR": "PARTLY"
+   },
+   "predicted": {
+    "X": "OFF",
+    "CR": "PARTLY"
+   },
+   "cache_n_0_X": 1.0,
+   "deviation_vs_C1": {
+    "C2": 0.0,
+    "W1": 0.225,
+    "W2": 0.225,
+    "W3": 0.225,
+    "X1": 0.375,
+    "X2": 0.375,
+    "X3": 0.375,
+    "Xd": 0.375,
+    "CR0": 0.35,
+    "CR1": 0.35,
+    "CR2": 0.35,
+    "CR3": 0.35,
+    "CRd": 0.55
+   }
+  },
+  "H2a": {
+   "0.30.7": true,
+   "0.30.10": true,
+   "0.40.22": true,
+   "0.40.23": true
+  },
+  "H2b": {
+   "0.30.7": true,
+   "0.30.10": true,
+   "0.40.22": true,
+   "0.40.23": true
+  },
+  "H2c": true,
+  "H2d": {
+   "0.30.7": true,
+   "0.30.10": false,
+   "0.40.22": true,
+   "0.40.23": true
+  },
+  "H2e": {
+   "0.30.7": true,
+   "0.30.10": true,
+   "0.40.22": true,
+   "0.40.23": true
+  }
+ },
+ "RQ3": {
+  "gotests": {
+   "attempt": 1,
+   "n_tests": 5,
+   "unusable_golden": [
+    "math_ops_clamp",
+    "string_utils_contains_any"
+   ],
+   "red": {
+    "L1": [],
+    "L2": [],
+    "L3": [],
+    "A1": [],
+    "A2": [],
+    "A3": [],
+    "X1": [],
+    "X2": [],
+    "X3": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "K1": [
+     "string_utils_parse_key_value"
+    ],
+    "K2": [
+     "string_utils_parse_key_value"
+    ],
+    "K3": [
+     "string_utils_parse_key_value"
+    ]
+   },
+   "class_of_test": {
+    "business_logic_format_currency": "stable green",
+    "data_processing_filter_positive": "stable green",
+    "math_ops_factorial": "stable green",
+    "string_utils_parse_key_value": "other red",
+    "user_service_hash_password": "stable green"
+   },
+   "class_counts": {
+    "other red": 1,
+    "stable green": 4
+   },
+   "cold_red_total": 0,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [],
+   "minutes": 82.8
+  },
+  "pdl_c": {
+   "attempt": 1,
+   "n_tests": 50,
+   "unusable_golden": [],
+   "red": {
+    "L1": [
+     "examples/independent/independent.pdl",
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "L2": [
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "L3": [
+     "examples/independent/independent.pdl"
+    ],
+    "A1": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ],
+    "A2": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ],
+    "A3": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_react.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ],
+    "X1": [
+     "examples/demo/6-code-json.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/programs/code/code-eval.pdl",
+     "examples/tutorial/programs/code/code.pdl",
+     "pdl-live-react/src-tauri/tests/cli/model-input-array.pdl",
+     "pdl-live-react/src-tauri/tests/cli/model-input-nested.pdl"
+    ],
+    "X2": [
+     "examples/chatbot/chatbot.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/calling_llm_chaining.pdl",
+     "examples/tutorial/programs/code/code.pdl",
+     "pdl-live-react/src-tauri/tests/cli/model-input-string.pdl"
+    ],
+    "X3": [
+     "examples/demo/5-code-eval.pdl",
+     "examples/demo/6-code-json.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/programs/chatbot.pdl",
+     "examples/tutorial/programs/code/code-eval.pdl",
+     "examples/tutorial/programs/code/code-json.pdl",
+     "examples/tutorial/programs/code/code.pdl"
+    ],
+    "P1": [
+     "examples/demo/5-code-eval.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/programs/code/code-eval.pdl"
+    ],
+    "P2": [
+     "examples/demo/5-code-eval.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_react.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/programs/code/code-eval.pdl"
+    ],
+    "P3": [
+     "examples/demo/5-code-eval.pdl",
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_react.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl",
+     "examples/tutorial/programs/code/code-eval.pdl"
+    ],
+    "K1": [
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "K2": [
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "K3": [
+     "examples/independent/independent.pdl",
+     "examples/prompt_library/gsm8k_react.pdl"
+    ]
+   },
+   "class_of_test": {
+    "examples/aggregators/contribute_in_stderr.pdl": "stable green",
+    "examples/aggregators/contribute_in_stdout.pdl": "stable green",
+    "examples/chatbot/chatbot.pdl": "other red",
+    "examples/demo/1-hello.pdl": "stable green",
+    "examples/demo/2-model-chaining.pdl": "stable green",
+    "examples/demo/3-def-use.pdl": "stable green",
+    "examples/demo/4-function.pdl": "stable green",
+    "examples/demo/5-code-eval.pdl": "other red",
+    "examples/demo/6-code-json.pdl": "state-dependent",
+    "examples/demo/7-chatbot-roles.pdl": "state-dependent",
+    "examples/demo/8-tools.pdl": "stable green",
+    "examples/fibonacci/fib.pdl": "state-dependent",
+    "examples/independent/independent.pdl": "unstable when cold",
+    "examples/independent/independent_docs.pdl": "state-dependent",
+    "examples/independent/independent_for.pdl": "stable green",
+    "examples/independent/test.pdl": "stable green",
+    "examples/map-reduce/context_fork.pdl": "stable green",
+    "examples/ppdl/name_finder.pdl": "stable green",
+    "examples/prompt_library/gsm8k_cot.pdl": "stable green",
+    "examples/prompt_library/gsm8k_react.pdl": "unstable when cold",
+    "examples/prompt_library/gsm8k_rewoo.pdl": "state-dependent",
+    "examples/tools/calc.pdl": "stable green",
+    "examples/tutorial/calling_llm.pdl": "stable green",
+    "examples/tutorial/calling_llm_chaining.pdl": "other red",
+    "examples/tutorial/calling_llm_with_input.pdl": "stable green",
+    "examples/tutorial/calling_llm_with_input_messages.pdl": "stable green",
+    "examples/tutorial/calling_llm_with_input_messages_var.pdl": "stable green",
+    "examples/tutorial/code_pdl.pdl": "stable green",
+    "examples/tutorial/defs.pdl": "stable green",
+    "examples/tutorial/function_call_in_jinja.pdl": "stable green",
+    "examples/tutorial/function_definition.pdl": "stable green",
+    "examples/tutorial/function_empty_context.pdl": "stable green",
+    "examples/tutorial/lastOf.pdl": "stable green",
+    "examples/tutorial/local_computation.pdl": "stable green",
+    "examples/tutorial/muting_block_output.pdl": "stable green",
+    "examples/tutorial/parser-regex.pdl": "stable green",
+    "examples/tutorial/parser_regex_code.pdl": "stable green",
+    "examples/tutorial/pdl_usage.pdl": "stable green",
+    "examples/tutorial/programs/chatbot.pdl": "other red",
+    "examples/tutorial/programs/code/code-eval.pdl": "state-dependent",
+    "examples/tutorial/programs/code/code-json.pdl": "other red",
+    "examples/tutorial/programs/code/code.pdl": "state-dependent",
+    "examples/tutorial/role.pdl": "stable green",
+    "examples/tutorial/sdk/hello.pdl": "stable green",
+    "examples/tutorial/structured_decoding.pdl": "stable green",
+    "examples/tutorial/type_checking.pdl": "stable green",
+    "examples/tutorial/variable_def_use.pdl": "stable green",
+    "pdl-live-react/src-tauri/tests/cli/model-input-array.pdl": "other red",
+    "pdl-live-react/src-tauri/tests/cli/model-input-nested.pdl": "other red",
+    "pdl-live-react/src-tauri/tests/cli/model-input-string.pdl": "other red"
+   },
+   "class_counts": {
+    "unstable when cold": 2,
+    "state-dependent": 7,
+    "other red": 8,
+    "stable green": 33
+   },
+   "cold_red_total": 4,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [],
+   "minutes": 102.3
+  },
+  "pdl_s": {
+   "attempt": 1,
+   "n_tests": 50,
+   "unusable_golden": [],
+   "red": {
+    "LS1": [
+     "examples/independent/independent.pdl",
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "LS2": [
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "LS3": [
+     "examples/prompt_library/gsm8k_react.pdl"
+    ],
+    "AS1": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_react.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ],
+    "AS2": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ],
+    "AS3": [
+     "examples/demo/7-chatbot-roles.pdl",
+     "examples/fibonacci/fib.pdl",
+     "examples/independent/independent_docs.pdl",
+     "examples/prompt_library/gsm8k_rewoo.pdl"
+    ]
+   },
+   "class_of_test": {
+    "examples/aggregators/contribute_in_stderr.pdl": "stable green",
+    "examples/aggregators/contribute_in_stdout.pdl": "stable green",
+    "examples/chatbot/chatbot.pdl": "stable green",
+    "examples/demo/1-hello.pdl": "stable green",
+    "examples/demo/2-model-chaining.pdl": "stable green",
+    "examples/demo/3-def-use.pdl": "stable green",
+    "examples/demo/4-function.pdl": "stable green",
+    "examples/demo/5-code-eval.pdl": "stable green",
+    "examples/demo/6-code-json.pdl": "stable green",
+    "examples/demo/7-chatbot-roles.pdl": "state-dependent",
+    "examples/demo/8-tools.pdl": "stable green",
+    "examples/fibonacci/fib.pdl": "state-dependent",
+    "examples/independent/independent.pdl": "unstable when cold",
+    "examples/independent/independent_docs.pdl": "state-dependent",
+    "examples/independent/independent_for.pdl": "stable green",
+    "examples/independent/test.pdl": "stable green",
+    "examples/map-reduce/context_fork.pdl": "stable green",
+    "examples/ppdl/name_finder.pdl": "stable green",
+    "examples/prompt_library/gsm8k_cot.pdl": "stable green",
+    "examples/prompt_library/gsm8k_react.pdl": "red in all cold runs",
+    "examples/prompt_library/gsm8k_rewoo.pdl": "state-dependent",
+    "examples/tools/calc.pdl": "stable green",
+    "examples/tutorial/calling_llm.pdl": "stable green",
+    "examples/tutorial/calling_llm_chaining.pdl": "stable green",
+    "examples/tutorial/calling_llm_with_input.pdl": "stable green",
+    "examples/tutorial/calling_llm_with_input_messages.pdl": "stable green",
+    "examples/tutorial/calling_llm_with_input_messages_var.pdl": "stable green",
+    "examples/tutorial/code_pdl.pdl": "stable green",
+    "examples/tutorial/defs.pdl": "stable green",
+    "examples/tutorial/function_call_in_jinja.pdl": "stable green",
+    "examples/tutorial/function_definition.pdl": "stable green",
+    "examples/tutorial/function_empty_context.pdl": "stable green",
+    "examples/tutorial/lastOf.pdl": "stable green",
+    "examples/tutorial/local_computation.pdl": "stable green",
+    "examples/tutorial/muting_block_output.pdl": "stable green",
+    "examples/tutorial/parser-regex.pdl": "stable green",
+    "examples/tutorial/parser_regex_code.pdl": "stable green",
+    "examples/tutorial/pdl_usage.pdl": "stable green",
+    "examples/tutorial/programs/chatbot.pdl": "stable green",
+    "examples/tutorial/programs/code/code-eval.pdl": "stable green",
+    "examples/tutorial/programs/code/code-json.pdl": "stable green",
+    "examples/tutorial/programs/code/code.pdl": "stable green",
+    "examples/tutorial/role.pdl": "stable green",
+    "examples/tutorial/sdk/hello.pdl": "stable green",
+    "examples/tutorial/structured_decoding.pdl": "stable green",
+    "examples/tutorial/type_checking.pdl": "stable green",
+    "examples/tutorial/variable_def_use.pdl": "stable green",
+    "pdl-live-react/src-tauri/tests/cli/model-input-array.pdl": "stable green",
+    "pdl-live-react/src-tauri/tests/cli/model-input-nested.pdl": "stable green",
+    "pdl-live-react/src-tauri/tests/cli/model-input-string.pdl": "stable green"
+   },
+   "class_counts": {
+    "state-dependent": 4,
+    "unstable when cold": 1,
+    "stable green": 44,
+    "red in all cold runs": 1
+   },
+   "cold_red_total": 4,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [
+    "LS2",
+    "LS3"
+   ],
+   "minutes": 38.6
+  },
+  "council": {
+   "attempt": 1,
+   "n_tests": 1,
+   "unusable_golden": [],
+   "red": {
+    "L1": [],
+    "L2": [],
+    "L3": [],
+    "A1": [],
+    "A2": [],
+    "A3": [],
+    "X1": [],
+    "X2": [],
+    "X3": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "K1": [],
+    "K2": [],
+    "K3": []
+   },
+   "class_of_test": {
+    "test_single_message": "stable green"
+   },
+   "class_counts": {
+    "stable green": 1
+   },
+   "cold_red_total": 0,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [],
+   "minutes": 4.7
+  },
+  "mall": {
+   "attempt": 1,
+   "n_tests": 7,
+   "unusable_golden": [],
+   "red": {
+    "L1": [],
+    "L2": [],
+    "L3": [],
+    "A1": [
+     "Classify on Ollama works"
+    ],
+    "A2": [
+     "Classify on Ollama works"
+    ],
+    "A3": [
+     "Classify on Ollama works"
+    ],
+    "X1": [
+     "Classify on Ollama works"
+    ],
+    "X2": [
+     "Classify on Ollama works"
+    ],
+    "X3": [
+     "Classify on Ollama works"
+    ],
+    "P1": [
+     "Classify on Ollama works"
+    ],
+    "P2": [
+     "Classify on Ollama works"
+    ],
+    "P3": [
+     "Classify on Ollama works"
+    ],
+    "K1": [],
+    "K2": [],
+    "K3": []
+   },
+   "class_of_test": {
+    "Classify on Ollama works": "state-dependent",
+    "Custom on Ollama works": "stable green",
+    "Extract on Ollama works": "stable green",
+    "Sentiment on Ollama works": "stable green",
+    "Summarize on Ollama works": "stable green",
+    "Translate on Ollama works": "stable green",
+    "Verify on Ollama works": "stable green"
+   },
+   "class_counts": {
+    "state-dependent": 1,
+    "stable green": 6
+   },
+   "cold_red_total": 0,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [],
+   "minutes": 13.5
+  },
+  "rollama": {
+   "attempt": 1,
+   "n_tests": 2,
+   "unusable_golden": [],
+   "red": {
+    "L1": [],
+    "L2": [],
+    "L3": [],
+    "A1": [],
+    "A2": [],
+    "A3": [],
+    "X1": [],
+    "X2": [],
+    "X3": [],
+    "P1": [],
+    "P2": [],
+    "P3": [],
+    "K1": [],
+    "K2": [],
+    "K3": []
+   },
+   "class_of_test": {
+    "Test seed": "stable green",
+    "Test stream": "stable green"
+   },
+   "class_counts": {
+    "stable green": 2
+   },
+   "cold_red_total": 0,
+   "n_cold_runs": 3,
+   "crash_at_shutdown": [],
+   "minutes": 21.7
+  },
+  "H3a": false,
+  "H3b_sequential_cold_0": false,
+  "H3b_concurrent_state_dependent": true,
+  "H3c": {
+   "council": true,
+   "mall": false,
+   "rollama": true
+  },
+  "H3": "PARTIALLY SUPPORTED",
+  "changed_texts_descriptive": {
+   "pdl_s": {
+    "n_requests_t0_cold": 67,
+    "texts_changed_vs_first_cold": {
+     "LS2": 1,
+     "LS3": 1,
+     "AS1": 5,
+     "AS2": 5,
+     "AS3": 5
+    }
+   },
+   "gotests": {
+    "n_requests_t0_cold": 5,
+    "texts_changed_vs_first_cold": {
+     "L2": 0,
+     "L3": 0,
+     "A1": 1,
+     "A2": 1,
+     "A3": 1
+    }
+   },
+   "pdl_c": {
+    "n_requests_t0_cold": 67,
+    "texts_changed_vs_first_cold": {
+     "L2": 1,
+     "L3": 0,
+     "A1": 5,
+     "A2": 4,
+     "A3": 4
+    }
+   },
+   "council": {
+    "n_requests_t0_cold": 6,
+    "texts_changed_vs_first_cold": {
+     "L2": 0,
+     "L3": 0,
+     "A1": 0,
+     "A2": 0,
+     "A3": 0
+    }
+   }
+  }
+ }
+}

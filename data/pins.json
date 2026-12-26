@@ -1,0 +1,44 @@
+{
+ "engine": {
+  "0.30.7": {
+   "ollama_exe": "e1da5af568f72243d6386af775044304984aa8f695d428a92001d921d1d72b69",
+   "llama_server_exe": "e0e0d73519dabe01f746b6d79238fac6a42d4c957511789b0e228490248350a4",
+   "libllama_server_impl": "27ac62a9cb7eb2f3983abb0ec64c183e40f1744c591135bb286a5c7003d3e3b1"
+  },
+  "0.30.10": {
+   "ollama_exe": "e44b55b3f10310663ac058d82d0ee18eb2bee6b20ccd0e8d992b48095961d225",
+   "llama_server_exe": "0da24b1e082e87df7db915d0e0e5d162eebe423e25b687d73475e6d357d5b92a",
+   "libllama_server_impl": "33a4c1c94cdf41fed4ceff5f42e13be4d85c1cb7147b4fa4bc92c0d94d4b1407"
+  },
+  "0.40.22": {
+   "ollama_exe": "617acbf666264a4cce56b068280261f3e21eda9cc8983dee124c3a2791c6d00f",
+   "llama_server_exe": "9b6a73dde64ac8be2d125f7cf21c3cb87aa571a403c684455ac6dd5f69002014",
+   "libllama_server_impl": "433e74091f4d996d989d30e141b5809b3bb69df0dbd9fcfadf6519f882e93577"
+  },
+  "0.40.23": {
+   "ollama_exe": "b91248a9e876752508393051555c231888c8a7929260b513698c7b7560f393c8",
+   "llama_server_exe": "afa7abfd00c3382271c6f91da3a5cc4ba9110f790b374c1ae76b767320aa7bbe",
+   "libllama_server_impl": "5608a1c5600d50920e85c33b229230b9cba9bc31a44853e6bd2b6ec9c21f1a2b"
+  }
+ },
+ "model": {
+  "qwen2.5:3b": {
+   "manifest_sha256": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+   "weights_sha256_khai": "5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+   "weights_sha256_bam": "5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+   "weights_size": 1929903008
+  },
+  "llama3.2:3b": {
+   "manifest_sha256": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+   "weights_sha256_khai": "dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+   "weights_sha256_bam": "dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+   "weights_size": 2019377376
+  },
+  "phi4-mini:3.8b": {
+   "manifest_sha256": "b9db5daa27583d278796ac1fceaa934d09d09b3688a82e5889d089535b8c7a38",
+   "weights_sha256_khai": "3c168af1dea0a414299c7d9077e100ac763370e5a98b3c53801a958a47f0a5db",
+   "weights_sha256_bam": "3c168af1dea0a414299c7d9077e100ac763370e5a98b3c53801a958a47f0a5db",
+   "weights_size": 2491874624
+  }
+ }
+}

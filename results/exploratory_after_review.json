@@ -1,0 +1,373 @@
+{
+ "pairs": {
+  "qwen2.5:3b|E1": {
+   "WA": {
+    "p": 0.1597222222222222,
+    "ci95": [
+     0.11940972222222254,
+     0.2013888888888889
+    ],
+    "count_by_run": [
+     37,
+     39,
+     39
+    ],
+    "questions_affected": 39
+   },
+   "WB": {
+    "p": 0.26944444444444443,
+    "ci95": [
+     0.22083333333333333,
+     0.3194444444444444
+    ],
+    "count_by_run": [
+     66,
+     64,
+     64
+    ],
+    "questions_affected": 70
+   },
+   "interleaved_vs_WA3": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0
+   },
+   "interleaved_vs_golden": {
+    "I1": 39,
+    "I2": 39,
+    "I3": 39
+   },
+   "WA_vs_each_other": {
+    "WA1_WA2": 2,
+    "WA2_WA3": 0
+   }
+  },
+  "llama3.2:3b|E1": {
+   "WA": {
+    "p": 0.0125,
+    "ci95": [
+     0.0,
+     0.029166666666666667
+    ],
+    "count_by_run": [
+     3,
+     3,
+     3
+    ],
+    "questions_affected": 3
+   },
+   "WB": {
+    "p": 0.08333333333333333,
+    "ci95": [
+     0.05694444444444444,
+     0.1111111111111111
+    ],
+    "count_by_run": [
+     21,
+     23,
+     16
+    ],
+    "questions_affected": 32
+   },
+   "interleaved_vs_WA3": {
+    "I1": 3,
+    "I2": 0,
+    "I3": 0
+   },
+   "interleaved_vs_golden": {
+    "I1": 4,
+    "I2": 3,
+    "I3": 3
+   },
+   "WA_vs_each_other": {
+    "WA1_WA2": 0,
+    "WA2_WA3": 0
+   }
+  },
+  "qwen2.5:3b|E2": {
+   "WA": {
+    "p": 0.1597222222222222,
+    "ci95": [
+     0.11940972222222254,
+     0.2013888888888889
+    ],
+    "count_by_run": [
+     37,
+     39,
+     39
+    ],
+    "questions_affected": 39
+   },
+   "WB": {
+    "p": 0.26944444444444443,
+    "ci95": [
+     0.22083333333333333,
+     0.3194444444444444
+    ],
+    "count_by_run": [
+     66,
+     64,
+     64
+    ],
+    "questions_affected": 70
+   },
+   "interleaved_vs_WA3": {
+    "I1": 0,
+    "I2": 0,
+    "I3": 0
+   },
+   "interleaved_vs_golden": {
+    "I1": 39,
+    "I2": 39,
+    "I3": 39
+   },
+   "WA_vs_each_other": {
+    "WA1_WA2": 2,
+    "WA2_WA3": 0
+   },
+   "cached_tokens_by_stage": {
+    "route": {
+     "equal": [
+      0,
+      950
+     ],
+     "different": [
+      86,
+      130
+     ]
+    },
+    "generate": {
+     "equal": [
+      0,
+      6
+     ],
+     "different": [
+      340,
+      1074
+     ]
+    }
+   },
+   "red_route_tests_when_shuffled": {
+    "shared_prefix_only": 80,
+    "whole_prompt": 0,
+    "cached_token_difference_counts": {
+     "-2": 2,
+     "-1": 35,
+     "1": 35,
+     "2": 4,
+     "3": 1,
+     "105": 2,
+     "107": 1
+    }
+   }
+  },
+  "llama3.2:3b|E2": {
+   "WA": {
+    "p": 0.004166666666666667,
+    "ci95": [
+     0.0,
+     0.0125
+    ],
+    "count_by_run": [
+     1,
+     1,
+     1
+    ],
+    "questions_affected": 1
+   },
+   "WB": {
+    "p": 0.05277777777777778,
+    "ci95": [
+     0.034722222222222224,
+     0.07222222222222222
+    ],
+    "count_by_run": [
+     18,
+     11,
+     9
+    ],
+    "questions_affected": 27
+   },
+   "interleaved_vs_WA3": {
+    "I1": 2,
+    "I2": 0,
+    "I3": 0
+   },
+   "interleaved_vs_golden": {
+    "I1": 3,
+    "I2": 1,
+    "I3": 1
+   },
+   "WA_vs_each_other": {
+    "WA1_WA2": 0,
+    "WA2_WA3": 0
+   },
+   "cached_tokens_by_stage": {
+    "route": {
+     "equal": [
+      0,
+      950
+     ],
+     "different": [
+      34,
+      130
+     ]
+    },
+    "generate": {
+     "equal": [
+      0,
+      905
+     ],
+     "different": [
+      12,
+      175
+     ]
+    }
+   },
+   "red_route_tests_when_shuffled": {
+    "shared_prefix_only": 28,
+    "whole_prompt": 0,
+    "cached_token_difference_counts": {
+     "-3": 2,
+     "-1": 10,
+     "1": 14,
+     "111": 2
+    }
+   }
+  },
+  "phi4-mini:3.8b|E1": {
+   "WA": {
+    "p": 0.008333333333333333,
+    "ci95": [
+     0.0,
+     0.020833333333333332
+    ],
+    "count_by_run": [
+     2,
+     2,
+     2
+    ],
+    "questions_affected": 2
+   },
+   "WB": {
+    "p": 0.13055555555555556,
+    "ci95": [
+     0.10138888888888889,
+     0.16111111111111112
+    ],
+    "count_by_run": [
+     36,
+     29,
+     29
+    ],
+    "questions_affected": 57
+   },
+   "interleaved_vs_WA3": {
+    "I1": 6,
+    "I2": 0,
+    "I3": 0
+   },
+   "interleaved_vs_golden": {
+    "I1": 8,
+    "I2": 2,
+    "I3": 2
+   },
+   "WA_vs_each_other": {
+    "WA1_WA2": 0,
+    "WA2_WA3": 0
+   }
+  }
+ },
+ "S_0.30.10": {
+  "C1": {
+   "differs_from_C1": 0,
+   "max_load_seconds": 2.75,
+   "loads_over_1s": 1
+  },
+  "C2": {
+   "differs_from_C1": 0,
+   "max_load_seconds": 3.22,
+   "loads_over_1s": 1
+  },
+  "W3": {
+   "differs_from_C1": 12,
+   "max_load_seconds": 0.21,
+   "loads_over_1s": 0
+  },
+  "P3": {
+   "differs_from_C1": 12,
+   "max_load_seconds": 0.2,
+   "loads_over_1s": 0
+  },
+  "S1": {
+   "differs_from_C1": 0,
+   "max_load_seconds": 3.38,
+   "loads_over_1s": 1
+  },
+  "S2": {
+   "differs_from_C1": 12,
+   "max_load_seconds": 0.2,
+   "loads_over_1s": 0
+  },
+  "S3": {
+   "differs_from_C1": 12,
+   "max_load_seconds": 0.21,
+   "loads_over_1s": 0
+  },
+  "Sd": {
+   "differs_from_C1": 17,
+   "max_load_seconds": 0.19,
+   "loads_over_1s": 0
+  }
+ },
+ "pdl_shutdown_crashes": [
+  [
+   "pdl_s",
+   "LS2",
+   3221226505,
+   "crash at shutdown after the summary"
+  ],
+  [
+   "pdl_s",
+   "LS3",
+   3221226505,
+   "crash at shutdown after the summary"
+  ]
+ ],
+ "pdl_red_when_cold": {
+  "pdl_s": {
+   "LS1": {
+    "examples/independent/independent.pdl": "hello in French!Hello! In French, \"hello\" is translated as \"bonjour\". en Espanol!Hello! ¿Cómo estás?Which language did I use last?You used Spanish in your last message.",
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}"
+   },
+   "LS2": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}"
+   },
+   "LS3": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}"
+   }
+  },
+  "pdl_c": {
+   "L1": {
+    "examples/independent/independent.pdl": "hello in French!Hello! In French, \"hello\" is translated as \"bonjour\". en Espanol!Hello! ¿Cómo estás?Which language did I use last?You used Spanish in your last message.",
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '$720'}"
+   },
+   "L2": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '$720'}"
+   },
+   "L3": {
+    "examples/independent/independent.pdl": "hello in French!Hello! In French, \"hello\" is translated as \"bonjour\". en Espanol!Hello! ¿Cómo estás?Which language did I use last?You used Spanish in your last message."
+   },
+   "K1": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}"
+   },
+   "K2": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}"
+   },
+   "K3": {
+    "examples/prompt_library/gsm8k_react.pdl": "Result: {'answer': '720'}",
+    "examples/independent/independent.pdl": "hello in French!Hello! In French, \"hello\" is translated as \"bonjour\". en Espanol!Hello! ¿Cómo estás?Which language did I use last?You used Spanish in your last message."
+   }
+  }
+ }
+}

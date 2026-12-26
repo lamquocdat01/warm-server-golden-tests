@@ -1,0 +1,729 @@
+{
+ "pairs": {
+  "qwen2.5:3b|E1": {
+   "route": {
+    "byte": {
+     "k": 83,
+     "n": 720,
+     "p": 0.11527777777777778
+    },
+    "WA": {
+     "k": 3,
+     "n": 360,
+     "p": 0.008333333333333333
+    },
+    "WB": {
+     "k": 80,
+     "n": 360,
+     "p": 0.2222222222222222
+    },
+    "label": {
+     "k": 7,
+     "n": 720,
+     "p": 0.009722222222222222
+    },
+    "normalised": {
+     "k": 83,
+     "n": 720,
+     "p": 0.11527777777777778
+    }
+   },
+   "generate": {
+    "byte": {
+     "k": 226,
+     "n": 720,
+     "p": 0.3138888888888889
+    },
+    "WA": {
+     "k": 112,
+     "n": 360,
+     "p": 0.3111111111111111
+    },
+    "WB": {
+     "k": 114,
+     "n": 360,
+     "p": 0.31666666666666665
+    },
+    "label": {
+     "k": 42,
+     "n": 720,
+     "p": 0.058333333333333334
+    },
+    "normalised": {
+     "k": 214,
+     "n": 720,
+     "p": 0.2972222222222222
+    }
+   },
+   "normalised": {
+    "k": 297,
+    "n": 1440,
+    "p": 0.20625
+   },
+   "distinct_texts": {
+    "1": 157,
+    "2": 80,
+    "3": 3,
+    "4": 0,
+    "5": 0
+   },
+   "both_items_of_question_affected": 70,
+   "golden_recorded_warm_WA2": {
+    "WA3": {
+     "k": 0,
+     "n": 240,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 79,
+     "n": 720,
+     "p": 0.10972222222222222
+    },
+    "cold": {
+     "k": 117,
+     "n": 720,
+     "p": 0.1625
+    }
+   }
+  },
+  "llama3.2:3b|E1": {
+   "route": {
+    "byte": {
+     "k": 47,
+     "n": 720,
+     "p": 0.06527777777777778
+    },
+    "WA": {
+     "k": 3,
+     "n": 360,
+     "p": 0.008333333333333333
+    },
+    "WB": {
+     "k": 44,
+     "n": 360,
+     "p": 0.12222222222222222
+    },
+    "label": {
+     "k": 3,
+     "n": 720,
+     "p": 0.004166666666666667
+    },
+    "normalised": {
+     "k": 45,
+     "n": 720,
+     "p": 0.0625
+    }
+   },
+   "generate": {
+    "byte": {
+     "k": 22,
+     "n": 720,
+     "p": 0.030555555555555555
+    },
+    "WA": {
+     "k": 6,
+     "n": 360,
+     "p": 0.016666666666666666
+    },
+    "WB": {
+     "k": 16,
+     "n": 360,
+     "p": 0.044444444444444446
+    },
+    "label": {
+     "k": 0,
+     "n": 720,
+     "p": 0.0
+    },
+    "normalised": {
+     "k": 20,
+     "n": 720,
+     "p": 0.027777777777777776
+    }
+   },
+   "normalised": {
+    "k": 65,
+    "n": 1440,
+    "p": 0.04513888888888889
+   },
+   "distinct_texts": {
+    "1": 205,
+    "2": 34,
+    "3": 1,
+    "4": 0,
+    "5": 0
+   },
+   "both_items_of_question_affected": 32,
+   "golden_recorded_warm_WA2": {
+    "WA3": {
+     "k": 0,
+     "n": 240,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 53,
+     "n": 720,
+     "p": 0.07361111111111111
+    },
+    "cold": {
+     "k": 9,
+     "n": 720,
+     "p": 0.0125
+    }
+   }
+  },
+  "qwen2.5:3b|E2": {
+   "route": {
+    "byte": {
+     "k": 83,
+     "n": 720,
+     "p": 0.11527777777777778
+    },
+    "WA": {
+     "k": 3,
+     "n": 360,
+     "p": 0.008333333333333333
+    },
+    "WB": {
+     "k": 80,
+     "n": 360,
+     "p": 0.2222222222222222
+    },
+    "label": {
+     "k": 7,
+     "n": 720,
+     "p": 0.009722222222222222
+    },
+    "normalised": {
+     "k": 83,
+     "n": 720,
+     "p": 0.11527777777777778
+    }
+   },
+   "generate": {
+    "byte": {
+     "k": 226,
+     "n": 720,
+     "p": 0.3138888888888889
+    },
+    "WA": {
+     "k": 112,
+     "n": 360,
+     "p": 0.3111111111111111
+    },
+    "WB": {
+     "k": 114,
+     "n": 360,
+     "p": 0.31666666666666665
+    },
+    "label": {
+     "k": 42,
+     "n": 720,
+     "p": 0.058333333333333334
+    },
+    "normalised": {
+     "k": 214,
+     "n": 720,
+     "p": 0.2972222222222222
+    }
+   },
+   "normalised": {
+    "k": 297,
+    "n": 1440,
+    "p": 0.20625
+   },
+   "distinct_texts": {
+    "1": 157,
+    "2": 80,
+    "3": 3,
+    "4": 0,
+    "5": 0
+   },
+   "both_items_of_question_affected": 70,
+   "golden_recorded_warm_WA2": {
+    "WA3": {
+     "k": 0,
+     "n": 240,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 79,
+     "n": 720,
+     "p": 0.10972222222222222
+    },
+    "cold": {
+     "k": 117,
+     "n": 720,
+     "p": 0.1625
+    }
+   },
+   "deviation_by_cache_n": {
+    "all": {
+     "equal": [
+      0,
+      956
+     ],
+     "different": [
+      426,
+      1204
+     ]
+    },
+    "route": {
+     "equal": [
+      0,
+      950
+     ],
+     "different": [
+      86,
+      130
+     ]
+    },
+    "generate": {
+     "equal": [
+      0,
+      6
+     ],
+     "different": [
+      340,
+      1074
+     ]
+    }
+   }
+  },
+  "llama3.2:3b|E2": {
+   "route": {
+    "byte": {
+     "k": 31,
+     "n": 720,
+     "p": 0.043055555555555555
+    },
+    "WA": {
+     "k": 3,
+     "n": 360,
+     "p": 0.008333333333333333
+    },
+    "WB": {
+     "k": 28,
+     "n": 360,
+     "p": 0.07777777777777778
+    },
+    "label": {
+     "k": 5,
+     "n": 720,
+     "p": 0.006944444444444444
+    },
+    "normalised": {
+     "k": 31,
+     "n": 720,
+     "p": 0.043055555555555555
+    }
+   },
+   "generate": {
+    "byte": {
+     "k": 10,
+     "n": 720,
+     "p": 0.013888888888888888
+    },
+    "WA": {
+     "k": 0,
+     "n": 360,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 10,
+     "n": 360,
+     "p": 0.027777777777777776
+    },
+    "label": {
+     "k": 0,
+     "n": 720,
+     "p": 0.0
+    },
+    "normalised": {
+     "k": 7,
+     "n": 720,
+     "p": 0.009722222222222222
+    }
+   },
+   "normalised": {
+    "k": 38,
+    "n": 1440,
+    "p": 0.02638888888888889
+   },
+   "distinct_texts": {
+    "1": 213,
+    "2": 26,
+    "3": 1,
+    "4": 0,
+    "5": 0
+   },
+   "both_items_of_question_affected": 27,
+   "golden_recorded_warm_WA2": {
+    "WA3": {
+     "k": 0,
+     "n": 240,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 39,
+     "n": 720,
+     "p": 0.05416666666666667
+    },
+    "cold": {
+     "k": 3,
+     "n": 720,
+     "p": 0.004166666666666667
+    }
+   },
+   "deviation_by_cache_n": {
+    "all": {
+     "equal": [
+      0,
+      1855
+     ],
+     "different": [
+      46,
+      305
+     ]
+    },
+    "route": {
+     "equal": [
+      0,
+      950
+     ],
+     "different": [
+      34,
+      130
+     ]
+    },
+    "generate": {
+     "equal": [
+      0,
+      905
+     ],
+     "different": [
+      12,
+      175
+     ]
+    }
+   }
+  },
+  "phi4-mini:3.8b|E1": {
+   "route": {
+    "byte": {
+     "k": 79,
+     "n": 720,
+     "p": 0.10972222222222222
+    },
+    "WA": {
+     "k": 6,
+     "n": 360,
+     "p": 0.016666666666666666
+    },
+    "WB": {
+     "k": 73,
+     "n": 360,
+     "p": 0.20277777777777778
+    },
+    "label": {
+     "k": 0,
+     "n": 720,
+     "p": 0.0
+    },
+    "normalised": {
+     "k": 68,
+     "n": 720,
+     "p": 0.09444444444444444
+    }
+   },
+   "generate": {
+    "byte": {
+     "k": 21,
+     "n": 720,
+     "p": 0.029166666666666667
+    },
+    "WA": {
+     "k": 0,
+     "n": 360,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 21,
+     "n": 360,
+     "p": 0.058333333333333334
+    },
+    "label": {
+     "k": 8,
+     "n": 720,
+     "p": 0.011111111111111112
+    },
+    "normalised": {
+     "k": 20,
+     "n": 720,
+     "p": 0.027777777777777776
+    }
+   },
+   "normalised": {
+    "k": 88,
+    "n": 1440,
+    "p": 0.06111111111111111
+   },
+   "distinct_texts": {
+    "1": 180,
+    "2": 57,
+    "3": 3,
+    "4": 0,
+    "5": 0
+   },
+   "both_items_of_question_affected": 57,
+   "golden_recorded_warm_WA2": {
+    "WA3": {
+     "k": 0,
+     "n": 240,
+     "p": 0.0
+    },
+    "WB": {
+     "k": 95,
+     "n": 720,
+     "p": 0.13194444444444445
+    },
+    "cold": {
+     "k": 6,
+     "n": 720,
+     "p": 0.008333333333333333
+    }
+   }
+  }
+ },
+ "E1_vs_E2": {
+  "qwen2.5:3b": {
+   "G": 240,
+   "WA1": 240,
+   "WA2": 240,
+   "WB1": 240,
+   "WB2": 240,
+   "WB3": 240
+  },
+  "llama3.2:3b": {
+   "G": 124,
+   "WA1": 122,
+   "WA2": 122,
+   "WB1": 125,
+   "WB2": 122,
+   "WB3": 127
+  }
+ },
+ "sent_twice": {
+  "RQ2a|0.40.23|main|Sd": {
+   "k": 20,
+   "n": 40,
+   "p": 0.5
+  },
+  "RQ2a|0.40.23|R|Rd": {
+   "k": 21,
+   "n": 40,
+   "p": 0.525
+  },
+  "RQ2a|0.40.23|N|Nd": {
+   "k": 20,
+   "n": 40,
+   "p": 0.5
+  },
+  "RQ2a|0.30.7|main|Sd": {
+   "k": 14,
+   "n": 40,
+   "p": 0.35
+  },
+  "RQ2a|0.30.7|R|Rd": {
+   "k": 22,
+   "n": 40,
+   "p": 0.55
+  },
+  "RQ2a|0.30.7|N|Nd": {
+   "k": 17,
+   "n": 40,
+   "p": 0.425
+  },
+  "RQ2a|0.40.22|main|Sd": {
+   "k": 20,
+   "n": 40,
+   "p": 0.5
+  },
+  "RQ2a|0.40.22|R|Rd": {
+   "k": 21,
+   "n": 40,
+   "p": 0.525
+  },
+  "RQ2a|0.40.22|N|Nd": {
+   "k": 20,
+   "n": 40,
+   "p": 0.5
+  },
+  "RQ2a|0.30.10|main|Sd": {
+   "k": 17,
+   "n": 40,
+   "p": 0.425
+  },
+  "RQ2a|0.30.10|R|Rd": {
+   "k": 22,
+   "n": 40,
+   "p": 0.55
+  },
+  "RQ2a|0.30.10|N|Nd": {
+   "k": 17,
+   "n": 40,
+   "p": 0.425
+  },
+  "RQ2a|LS0.40.23|main|Xd": {
+   "k": 0,
+   "n": 40,
+   "p": 0.0
+  },
+  "RQ2a|LS0.40.23|R|CRd": {
+   "k": 21,
+   "n": 40,
+   "p": 0.525
+  }
+ },
+ "tokens": {
+  "qwen2.5:3b|E1": {
+   "route": {
+    "prompt_min": 116,
+    "prompt_max": 135,
+    "prompt_mean": 122.45
+   },
+   "generate": {
+    "prompt_min": 257,
+    "prompt_max": 2551,
+    "prompt_mean": 979.0583333333333
+   }
+  },
+  "llama3.2:3b|E1": {
+   "route": {
+    "prompt_min": 112,
+    "prompt_max": 131,
+    "prompt_mean": 118.34166666666667
+   },
+   "generate": {
+    "prompt_min": 247,
+    "prompt_max": 2507,
+    "prompt_mean": 941.7083333333334
+   }
+  },
+  "qwen2.5:3b|E2": {
+   "route": {
+    "prompt_min": 116,
+    "prompt_max": 135,
+    "prompt_mean": 122.45
+   },
+   "generate": {
+    "prompt_min": 257,
+    "prompt_max": 2551,
+    "prompt_mean": 979.0583333333333
+   }
+  },
+  "llama3.2:3b|E2": {
+   "route": {
+    "prompt_min": 122,
+    "prompt_max": 141,
+    "prompt_mean": 128.34166666666667
+   },
+   "generate": {
+    "prompt_min": 257,
+    "prompt_max": 2517,
+    "prompt_mean": 951.7083333333334
+   }
+  },
+  "phi4-mini:3.8b|E1": {
+   "route": {
+    "prompt_min": 85,
+    "prompt_max": 103,
+    "prompt_mean": 91.21666666666667
+   },
+   "generate": {
+    "prompt_min": 223,
+    "prompt_max": 2473,
+    "prompt_mean": 910.1333333333333
+   }
+  }
+ },
+ "examples": [
+  {
+   "qid": "5726baf2dd62a815002e8e76",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "Free movement was increasingly based on \"citizenship\", so that people had rights to empower them to become economically and socially active. This is stated in [d0363].",
+   "warm": "Free movement was increasingly based on \"citizenship,\" so that people had rights to empower them to become economically and socially active. This shift occurred from the 1970s, reflecting a more \"social\" Europe.",
+   "label": [
+    "gold",
+    "nocite"
+   ]
+  },
+  {
+   "qid": "5ad261cfd7d075001a429063",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "NOT IN DOCUMENTS",
+   "warm": "Based on the information provided in [d0699], Rajan argues that \"systematic economic inequalities, within the United States and around the world, have created deep financial 'fault lines' that have made [financial] crises more likely to happen than in the past.\" Therefore, Rajan feels that systematic economic inequalities haven't created deep financial fault lines.",
+   "label": [
+    "abstain",
+    "gold"
+   ]
+  },
+  {
+   "qid": "5ad24b60d7d075001a428be7",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "Based on the information provided in the documents, one of the nationalities that the Huguenots established diplomatic contacts with was Germany. This can be inferred from the fact that around 1685, Huguenot refugees found a safe haven in the Lutheran and Reformed states in Germany and Scandinavia.",
+   "warm": "NOT IN DOCUMENTS",
+   "label": [
+    "nocite",
+    "abstain"
+   ]
+  },
+  {
+   "qid": "57283d173acd2414000df78f",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "The drainage basin of the Amazon was believed to have split in the middle of South America during the mid-Eocene. [d0372]",
+   "warm": "[According to document d0372,] the drainage basin of the Amazon was believed to have split in the middle of South America during the mid-Eocene.",
+   "label": [
+    "gold",
+    "nocite"
+   ]
+  },
+  {
+   "qid": "57264cc6dd62a815002e80e8",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "The plague thought to have spread in a similar manner to the Black Death is the Y. pestis, which is supported by the genetic evidence found in mass graves. This Y. pestis is believed to have originated in Central Asia and spread along the Silk Road, reaching Crimea by 1343. From there, it was carried by Oriental rat fleas living on black rats, which were regular passengers on merchant ships. This spread pattern is consistent with the spread of the Black Death.",
+   "warm": "NOT IN DOCUMENTS",
+   "label": [
+    "nocite",
+    "abstain"
+   ]
+  },
+  {
+   "qid": "573784fa1c45671900574487",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "An object's mass is directly proportional to the gravitational force experienced at the surface of the Earth. This relationship is described by the formula derived from Newton's Law of Gravitation, which states that the force on a spherical object of mass due to the gravitational pull of mass is given by the equation:\n\n\\[ F = G \\frac{m_1 m_2}{r^2} \\]\n\nWhere:\n- \\( F \\) is the gravitational force,\n- \\( G \\) is the gravitational constant,\n- \\( m_1 \\) and \\( m_2 \\) are the masses of the two objects,\n- \\( r \\) is the distance between the centers of the two masses.\n\nAt the surface of the Earth, the distance \\( r \\) is approximately the radius of the Earth, and the mass \\( m_2 \\) is the mass of the Earth. Therefore, the gravitational force \\( F \\) experienced by an object at the surface of the Earth is directly proportional to the object's mass \\( m_1 \\). [d1185]",
+   "warm": "An object's mass is directly proportional to the gravitational force experienced at the surface of the Earth. This relationship is described by Newton's Law of Gravitation, which states that the force on a spherical object of mass due to the gravitational pull of mass is given by the equation:\n\n[dn1185] \n\nIn this equation, the gravitational acceleration (g) is directly proportional to the mass of the attracting body (mass of the Earth in this case). Therefore, an object with a greater mass will experience a greater gravitational force at the Earth's surface.",
+   "label": [
+    "other",
+    "nocite"
+   ]
+  },
+  {
+   "qid": "572a1ba46aef051400155290",
+   "stage": "generate",
+   "run": "WA2",
+   "golden": "Excessive bureaucratic red tape is one of the reasons for extra-legal property ownership. This can be found in [d0708].",
+   "warm": "[Only relevant from d0708] Excessive bureaucratic red tape is one of the reasons for extra-legal ownership. Extra-legal ownership refers to property held outside the formal or legal property ownership registration system in many poor and developing countries.",
+   "label": [
+    "gold",
+    "nocite"
+   ]
+  }
+ ]
+}
